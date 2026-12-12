@@ -1,0 +1,14 @@
+\10. Online Quiz and Assessment Portal
+Problem Statement: Develop a platform for conducting online quizzes and evaluating student
+performance.
+Core Requirements
+ Admin can create quizzes and add multiple-choice questions.
+ Set quiz duration and maximum marks.
+ Students can view and attempt available quizzes.
+ Automatically evaluate submitted answers.
+ Display marks and results.
+ Maintain student performance history and leaderboard.
+Business Rules: A submitted quiz cannot be attempted again unless explicitly permitted. Marks
+must be calculated on the backend.
+Surprise Feature: Topic-wise performance analysis and personalised practice
+recommendations.
